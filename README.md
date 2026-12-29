@@ -1,5 +1,7 @@
 # Polish Trade Fairs Scraper
 
+**Note:** This repository contains only the description and screenshots. The source code is private; I'm happy to show it on request.
+
 A command-line tool that collects trade fair calendars and exhibitor lists from exhibition centres in Poland and exports them to CSV files ready to import into Google Sheets.
 
 It was built for lead research: find upcoming fairs, see who exhibits at each of them, and keep every record traceable to its source.
